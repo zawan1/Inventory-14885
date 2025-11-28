@@ -1,0 +1,12 @@
+inventory-system/
+├── src/
+│   ├── main.cpp
+│   ├── inventory.cpp
+│   ├── item.cpp
+│   └── file_handling.cpp
+├── include/
+│   └── inventory.h
+├── CMakeLists.txt
+├── LICENSE
+├── README.md
+└── RELEASE_NOTES.md
